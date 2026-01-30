@@ -10,3 +10,9 @@ Added
 - Added registries for easier access to component variants, blocks and themes
 - Added Components
 - Added MCP
+
+
+## v0.1-beta (2026-01-20)
+
+Added
+- Initial Code Added
